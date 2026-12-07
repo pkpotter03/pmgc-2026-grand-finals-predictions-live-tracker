@@ -1,0 +1,131 @@
+{
+  "_source": "https://liquipedia.net/pubgmobile/PUBG_Mobile_Global_Championship/2026/Statistics/Teams",
+  "_note": "Full per-stage standings incl. non-qualifiers, needed for lobby z-scores and bridge teams. Verified: placePoints sum to 384 (=32/match) and wwcd sums to 12 in every stage.",
+
+  "stages": {
+    "Gauntlet": {
+      "matches": 12,
+      "standings": [
+        { "team": "AK Gold Esports", "points": 108, "placePoints": 45, "elimPoints": 63, "wwcd": 1 },
+        { "team": "All Gamers", "points": 105, "placePoints": 32, "elimPoints": 73, "wwcd": 1 },
+        { "team": "4Thrives Esports", "points": 102, "placePoints": 41, "elimPoints": 61, "wwcd": 2 },
+        { "team": "S2G Esports", "points": 94, "placePoints": 39, "elimPoints": 55, "wwcd": 1 },
+        { "team": "Sharper Esports", "points": 93, "placePoints": 44, "elimPoints": 49, "wwcd": 3 },
+        { "team": "Team SouL", "points": 91, "placePoints": 20, "elimPoints": 71, "wwcd": 1 },
+        { "team": "Nongshim RedForce", "points": 82, "placePoints": 28, "elimPoints": 54, "wwcd": 1 },
+        { "team": "The MongolZ", "points": 78, "placePoints": 18, "elimPoints": 60, "wwcd": 0 },
+        { "team": "Gaming Stars Esports", "points": 71, "placePoints": 20, "elimPoints": 51, "wwcd": 0 },
+        { "team": "4K Esports", "points": 58, "placePoints": 25, "elimPoints": 33, "wwcd": 0 },
+        { "team": "Hustler Crew", "points": 54, "placePoints": 18, "elimPoints": 36, "wwcd": 1 },
+        { "team": "Aurora Gaming", "points": 54, "placePoints": 14, "elimPoints": 40, "wwcd": 1 },
+        { "team": "iKURD ESPORTS", "points": 54, "placePoints": 7, "elimPoints": 47, "wwcd": 0 },
+        { "team": "XForce Rejects", "points": 50, "placePoints": 14, "elimPoints": 36, "wwcd": 0 },
+        { "team": "Wolves Esports", "points": 49, "placePoints": 11, "elimPoints": 38, "wwcd": 0 },
+        { "team": "RoW Esports", "points": 43, "placePoints": 8, "elimPoints": 35, "wwcd": 0 }
+      ]
+    },
+
+    "GroupGreen": {
+      "matches": 12,
+      "standings": [
+        { "team": "Team Flash", "points": 119, "placePoints": 41, "elimPoints": 78, "wwcd": 2 },
+        { "team": "OLD NOT", "points": 99, "placePoints": 39, "elimPoints": 60, "wwcd": 1 },
+        { "team": "eArena", "points": 91, "placePoints": 32, "elimPoints": 59, "wwcd": 1 },
+        { "team": "Nongshim RedForce", "points": 89, "placePoints": 18, "elimPoints": 71, "wwcd": 1 },
+        { "team": "FURIA", "points": 79, "placePoints": 31, "elimPoints": 48, "wwcd": 1 },
+        { "team": "Nigma Galaxy", "points": 77, "placePoints": 22, "elimPoints": 55, "wwcd": 1 },
+        { "team": "Wolves Esports", "points": 77, "placePoints": 32, "elimPoints": 45, "wwcd": 0 },
+        { "team": "4K Esports", "points": 71, "placePoints": 20, "elimPoints": 51, "wwcd": 1 },
+        { "team": "XForce Rejects", "points": 70, "placePoints": 21, "elimPoints": 49, "wwcd": 1 },
+        { "team": "BRX MSM Esports", "points": 70, "placePoints": 20, "elimPoints": 50, "wwcd": 1 },
+        { "team": "AlUla Club Esports", "points": 70, "placePoints": 24, "elimPoints": 46, "wwcd": 0 },
+        { "team": "Horaa Esports", "points": 65, "placePoints": 22, "elimPoints": 43, "wwcd": 1 },
+        { "team": "Hustler Crew", "points": 63, "placePoints": 29, "elimPoints": 34, "wwcd": 1 },
+        { "team": "DRX", "points": 53, "placePoints": 13, "elimPoints": 40, "wwcd": 0 },
+        { "team": "Weibo Gaming", "points": 51, "placePoints": 14, "elimPoints": 37, "wwcd": 0 },
+        { "team": "Boars Gaming", "points": 44, "placePoints": 6, "elimPoints": 38, "wwcd": 0 }
+      ]
+    },
+
+    "GroupRed": {
+      "matches": 12,
+      "standings": [
+        { "team": "Alpha7 Esports", "points": 127, "placePoints": 38, "elimPoints": 89, "wwcd": 2 },
+        { "team": "Dplus", "points": 113, "placePoints": 47, "elimPoints": 66, "wwcd": 3 },
+        { "team": "Gaming Stars Esports", "points": 96, "placePoints": 36, "elimPoints": 60, "wwcd": 2 },
+        { "team": "Selibon Esports", "points": 90, "placePoints": 35, "elimPoints": 55, "wwcd": 1 },
+        { "team": "LGD Gaming", "points": 90, "placePoints": 35, "elimPoints": 55, "wwcd": 1 },
+        { "team": "Aurora Gaming", "points": 81, "placePoints": 18, "elimPoints": 63, "wwcd": 1 },
+        { "team": "RoW Esports", "points": 77, "placePoints": 19, "elimPoints": 58, "wwcd": 0 },
+        { "team": "Bigetron by Vitality", "points": 75, "placePoints": 25, "elimPoints": 50, "wwcd": 1 },
+        { "team": "Trained to Kill", "points": 68, "placePoints": 22, "elimPoints": 46, "wwcd": 0 },
+        { "team": "The MongolZ", "points": 66, "placePoints": 22, "elimPoints": 44, "wwcd": 1 },
+        { "team": "VARREL", "points": 56, "placePoints": 23, "elimPoints": 33, "wwcd": 0 },
+        { "team": "GOAT Team", "points": 55, "placePoints": 15, "elimPoints": 40, "wwcd": 0 },
+        { "team": "Geekay Esports", "points": 51, "placePoints": 23, "elimPoints": 28, "wwcd": 0 },
+        { "team": "R8 Esports", "points": 50, "placePoints": 12, "elimPoints": 38, "wwcd": 0 },
+        { "team": "BUF Esports", "points": 49, "placePoints": 11, "elimPoints": 38, "wwcd": 0 },
+        { "team": "iKURD ESPORTS", "points": 29, "placePoints": 3, "elimPoints": 26, "wwcd": 0 }
+      ]
+    },
+
+    "LastChance": {
+      "matches": 12,
+      "standings": [
+        { "team": "Nongshim RedForce", "points": 143, "placePoints": 43, "elimPoints": 100, "wwcd": 2 },
+        { "team": "Nigma Galaxy", "points": 97, "placePoints": 31, "elimPoints": 66, "wwcd": 2 },
+        { "team": "BRX MSM Esports", "points": 95, "placePoints": 36, "elimPoints": 59, "wwcd": 2 },
+        { "team": "RoW Esports", "points": 95, "placePoints": 25, "elimPoints": 70, "wwcd": 1 },
+        { "team": "The MongolZ", "points": 89, "placePoints": 38, "elimPoints": 51, "wwcd": 2 },
+        { "team": "FURIA", "points": 79, "placePoints": 32, "elimPoints": 47, "wwcd": 1 },
+        { "team": "4K Esports", "points": 77, "placePoints": 25, "elimPoints": 52, "wwcd": 0 },
+        { "team": "Bigetron by Vitality", "points": 75, "placePoints": 26, "elimPoints": 49, "wwcd": 0 },
+        { "team": "Wolves Esports", "points": 71, "placePoints": 24, "elimPoints": 47, "wwcd": 1 },
+        { "team": "AlUla Club Esports", "points": 70, "placePoints": 31, "elimPoints": 39, "wwcd": 1 },
+        { "team": "Aurora Gaming", "points": 64, "placePoints": 13, "elimPoints": 51, "wwcd": 0 },
+        { "team": "Selibon Esports", "points": 59, "placePoints": 18, "elimPoints": 41, "wwcd": 0 },
+        { "team": "Trained to Kill", "points": 55, "placePoints": 18, "elimPoints": 37, "wwcd": 0 },
+        { "team": "LGD Gaming", "points": 42, "placePoints": 8, "elimPoints": 34, "wwcd": 0 },
+        { "team": "VARREL", "points": 39, "placePoints": 15, "elimPoints": 24, "wwcd": 0 },
+        { "team": "XForce Rejects", "points": 27, "placePoints": 1, "elimPoints": 26, "wwcd": 0 }
+      ]
+    }
+  },
+
+  "cascade": [
+    { "from": "Gauntlet", "to": "GroupGreen" },
+    { "from": "Gauntlet", "to": "GroupRed" },
+    { "from": "GroupGreen", "to": "LastChance" },
+    { "from": "GroupRed", "to": "LastChance" }
+  ],
+
+  "_liquipediaNameNote": "Verbatim opponent name strings from the Grand Finals bracket wikitext (action=parse), lowercased by the parser. Explicit mapping, not fuzzy-matched, so a Liquipedia rename fails loudly instead of silently dropping a team.",
+  "_officialTeamIdNote": "team_id from the official esports.pubgmobile.com backend (prod-pubgm-sg-esports.playerinfinite.com), cross-referenced from each team's own qualifying-phase roster since the Grand Finals phase roster (phase_id 20) is not yet fully populated there. Primary live source; liquipediaName is the fallback if this API changes shape.",
+
+  "finalists": [
+    { "name": "AK Gold Esports", "qualifiedVia": "Gauntlet", "liquipediaName": "ak gold esports", "officialTeamId": "1170" },
+    { "name": "All Gamers", "qualifiedVia": "Gauntlet", "liquipediaName": "ag", "officialTeamId": "1039" },
+    { "name": "4Thrives Esports", "qualifiedVia": "Gauntlet", "liquipediaName": "4thrives", "officialTeamId": "1005" },
+    { "name": "S2G Esports", "qualifiedVia": "Gauntlet", "liquipediaName": "s2g", "officialTeamId": "1021" },
+    { "name": "Sharper Esports", "qualifiedVia": "Gauntlet", "liquipediaName": "sharper esports", "officialTeamId": "1118" },
+    { "name": "Team SouL", "qualifiedVia": "Gauntlet", "liquipediaName": "team soul", "officialTeamId": "1230" },
+    { "name": "Team Flash", "qualifiedVia": "GroupGreen", "liquipediaName": "team flash", "officialTeamId": "1000" },
+    { "name": "OLD NOT", "qualifiedVia": "GroupGreen", "liquipediaName": "old not", "officialTeamId": "1174" },
+    { "name": "eArena", "qualifiedVia": "GroupGreen", "liquipediaName": "earena", "officialTeamId": "1001" },
+    { "name": "Alpha7 Esports", "qualifiedVia": "GroupRed", "liquipediaName": "alpha7", "officialTeamId": "1030" },
+    { "name": "Dplus", "qualifiedVia": "GroupRed", "liquipediaName": "dplus", "officialTeamId": "1233" },
+    { "name": "Gaming Stars Esports", "qualifiedVia": "GroupRed", "liquipediaName": "gaming stars esports", "officialTeamId": "1019" },
+    { "name": "Nongshim RedForce", "qualifiedVia": "LastChance", "liquipediaName": "ns redforce", "officialTeamId": "1041" },
+    { "name": "Nigma Galaxy", "qualifiedVia": "LastChance", "liquipediaName": "nigma galaxy mea", "officialTeamId": "1013" },
+    { "name": "BRX MSM Esports", "qualifiedVia": "LastChance", "liquipediaName": "brx msm esports", "officialTeamId": "1140" },
+    { "name": "ULF Esports", "qualifiedVia": "Host", "liquipediaName": "ULF Esports", "officialTeamId": "1018" }
+  ],
+
+  "grandFinals": {
+    "matches": 19,
+    "placementPoints": [10, 6, 5, 4, 3, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0],
+    "matchPointAfter": 12,
+    "matchPointBonus": 10,
+    "_note": "Smash Rule: after match 12 the threshold is the leader's total + 10. From match 13 a team at or above it is Match Point Eligible; the first eligible team to take a WWCD is champion. If none by match 19, most points wins."
+  }
+}
